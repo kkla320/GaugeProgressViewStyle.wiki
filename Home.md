@@ -5,4 +5,5 @@
 
 # Extensions
 
+  - [Angle](./Angle)
   - [ProgressViewStyle](./ProgressViewStyle)

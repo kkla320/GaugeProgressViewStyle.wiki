@@ -8,6 +8,7 @@
 <details>
 <summary>Extensions</summary>
 
+  - [Angle](./Angle)
   - [ProgressViewStyle](./ProgressViewStyle)
 
 </details>
